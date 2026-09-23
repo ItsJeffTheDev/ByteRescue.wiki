@@ -14,15 +14,23 @@ ByteRescue is a read-oriented desktop utility for Windows: storage analysis, fil
 |---|---|
 | Install and run ByteRescue | [Installation](Installation) |
 | See what the app can do | [Features](Features) |
+| Take a tour of the GUI / do my first recovery | [Using ByteRescue](Using-ByteRescue) |
+| Use the byte-level Hex Viewer | [Hex Viewer](Hex-Viewer) |
 | Understand the Recovery Center's four modes | [Recovery Center](Recovery-Center) |
 | Know exactly which file formats are recoverable | [Recovery Signatures](Recovery-Signatures) |
 | Know which filesystems are supported | [Supported File Systems](Supported-File-Systems) |
 | Do recovery safely | [Best Practices](Best-Practices) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 | Understand a limitation or a common question | [FAQ](FAQ) |
+| Look up a term used across these pages | [Glossary](Glossary) |
+| See what's not implemented yet / what's planned | [Roadmap](Roadmap) |
+| Read the logs or turn on debug output | [Logging and Debugging](Logging-and-Debugging) |
 | Understand the codebase layout | [Project Structure](Project-Structure) |
+| Understand how carving/scanning actually works internally | [How It Works](How-It-Works) |
+| Add support for a new file format | [Adding a New Signature](Adding-a-New-Signature) |
 | Run the test suite | [Testing](Testing) |
 | Contribute code | [Contributing](Contributing) |
+| Report a security issue | [Security Policy](Security-Policy) |
 | See what changed between versions | [Changelog](Changelog) |
 
 ## What is ByteRescue?
