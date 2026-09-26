@@ -44,11 +44,11 @@ ByteRescue helps you:
 
 ## Project links
 
-- **Repository:** [github.com/CodingJeffRoblox/ByteRescue](https://github.com/CodingJeffRoblox/ByteRescue)
-- **Releases:** [Releases](https://github.com/CodingJeffRoblox/ByteRescue/releases)
-- **Report a bug:** [New bug report](https://github.com/CodingJeffRoblox/ByteRescue/issues/new?template=bug_report.yml)
-- **Request a feature:** [New feature request](https://github.com/CodingJeffRoblox/ByteRescue/issues/new?template=feature_request.yml)
-- **License:** [MIT](https://github.com/CodingJeffRoblox/ByteRescue/blob/main/LICENSE)
+- **Repository:** [github.com/ItsJeffTheDev/ByteRescue](https://github.com/ItsJeffTheDev/ByteRescue)
+- **Releases:** [Releases](https://github.com/ItsJeffTheDev/ByteRescue/releases)
+- **Report a bug:** [New bug report](https://github.com/ItsJeffTheDev/ByteRescue/issues/new?template=bug_report.yml)
+- **Request a feature:** [New feature request](https://github.com/ItsJeffTheDev/ByteRescue/issues/new?template=feature_request.yml)
+- **License:** [MIT](https://github.com/ItsJeffTheDev/ByteRescue/blob/main/LICENSE)
 
 ## Project tags
 
